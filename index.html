@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style-mom.css">
+    <title>Для мамочки</title>
+</head>
+
+<body>
+
+<!-- Блок с паролем -->
+<div id="password-screen">
+    <div class="password-box">
+        <h2>Введите пароль</h2>
+        <input type="password" id="password-input" placeholder="Пароль...">
+        <button onclick="checkPassword()">Войти</button>
+        <p id="error"></p>
+    </div>
+</div>
+
+<!-- Основной контент (скрыт по умолчанию!) -->
+<div id="content">
+    <h1>Мамочка ❤️</h1>
+
+    <p style="white-space: pre-line;">
+    Я создал этот небольшой сайт, чтобы искренне попросить у вас прощения.
+    Этот сайт — доказательство того, что на учёбе у меня всё хорошо,  
+    есть успехи, я стараюсь, и у меня всё получается.
+    </p>
+
+    <img src="formomsite.jpg" alt="фото" class="photo">
+
+</div>
+
+<script>
+function checkPassword() {
+    let input = document.getElementById("password-input").value;
+    let error = document.getElementById("error");
+
+    if (input === "Shahida") {
+        document.getElementById("password-screen").style.display = "none";
+        document.getElementById("content").style.display = "block";
+    } else {
+        error.textContent = "❌ Неверный пароль";
+    }
+}
+</script>
+
+</body>
+</html>
